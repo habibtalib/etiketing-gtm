@@ -1,0 +1,165 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backups/
+wp-content/languages/
+wp-content/themes/
+wp-content/plugins/*
+wp-content
+*.php
+CLAUDE.md
+
+# Keep documentation but exclude plugin source code
+!wp-content/plugins/eticketing-booking/
+wp-content/plugins/eticketing-booking/**
+!wp-content/plugins/eticketing-booking/docs/
+
+# WordPress Config & Database
+wp-config.php
+wp-config-sample.php
+*.sql
+*.sqlite
+
+# WordPress Files
+license.txt
+readme.html
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+index.php
+.htaccess
+wp*.php
+wordfence-waf.php
+
+# Server & Environment
+error_log
+error_log.*
+php.ini
+.htaccess
+htaccess
+*.log
+*.bak
+*.backup
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+cache/
+
+# Backup Files
+backup/
+backups/
+*.zip
+*.tar.gz
+*.rar
+
+# Sensitive Data
+.env
+.env.local
+.env.*.local
+credentials.json
+secrets.json
+*.key
+*.pem
+*.cert
+
+# Documentation Files to KEEP (whitelist)
+!*.md
+!LICENSE
+!README.md
+
+# Keep all markdown documentation
+!CLAUDE.md
+!GTM-GUIDE.md
+!GTM-PANDUAN.md
+!GTM-GUIDE.docx
+!GTM-PANDUAN.docx
+!CAC-TRACKING-GUIDE.md
+!GTM-CONSOLE-SETUP.md
+!GA4-INSTALLATION-GUIDE.md
+!GTM-GA4-MULTI-ENVIRONMENT-SETUP.md
+!GTM-GA4-DOMAIN-MIGRATION-STRATEGY.md
+!GTM-UNKNOWN-TAG-TYPE-FIX.md
+!GTM-MISSING-EVENTS-FIX.md
+!GTM-AFFECTED-FILES.md
+!GTM-PAYMENT-CALLBACK-FIX.md
+!GTM-FILES-TO-UPLOAD.md
+!FLUTTER-GTM-SETUP-GUIDE.md
+!META-TIKTOK-PIXEL-GUIDE.md
+
+# Templates directory (if you want to exclude)
+templates/
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer (if any)
+vendor/
+composer.lock
+
+# Build artifacts
+dist/
+build/
+
+# Database exports
+*.mysql
+*.sql.gz
+
+# Media files (optional - uncomment if needed)
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.ico
+# *.pdf
+# *.mov
+# *.mp4
+# *.mp3
+
+# Keep GitHub Actions workflows (if any)
+!.github/
+
+# Security
+wp-content/debug.log
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
